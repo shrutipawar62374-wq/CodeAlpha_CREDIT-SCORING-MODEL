@@ -70,10 +70,11 @@ This project demonstrates how Machine Learning can be used to analyse financial 
 
 ## 10. Project Files
 - `01_Credit_Scoring_Sample.csv` – Dataset
-- `credit_scoring_model.ipynb` – Python implementation
-- `Project_Explanation.docx` – Project documentation
-- `README.md` – Project information
-
+- `CODEALPHA_INTERNSHIP_TASK_1__CREDIT_SCORING_MODEL.ipynb` – Python implementation
+- `Credit_Scoring_Model_Project_Explanation.docx` – Project documentation
+- `README.m` – Project information
+- `credit_scoring_model.pkl`
+  
 ## 11. Disclaimer
 This project is developed for educational purposes only. The predictions are based on a small sample dataset and should not be used as the sole basis for real financial or lending decisions.
 
